@@ -1,8 +1,5 @@
 <template>
     <div class="h-screen w-64 bg-gray-800 text-white flex flex-col">
-    <div class="p-4 text-2xl font-bold border-b border-gray-700">
-      My Sidebar
-    </div>
     <nav class="flex-1 mt-4">
       <a
         href="#"
@@ -84,6 +81,7 @@
             <li>💬 New feedback received from <b>Bob</b>.</li>
           </ul>
         </div>
+        <div>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Laboriosam neque iste non atque saepe eveniet numquam vitae maxime, dolores corrupti, excepturi officia at ad suscipit hic sapiente. Eos, temporibus facilis.</div>
       </main>
     </div>
   </div>
