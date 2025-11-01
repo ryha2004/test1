@@ -1,4 +1,38 @@
 <template>
+    <div class="h-screen w-64 bg-gray-800 text-white flex flex-col">
+    <div class="p-4 text-2xl font-bold border-b border-gray-700">
+      My Sidebar
+    </div>
+    <nav class="flex-1 mt-4">
+      <a
+        href="#"
+        class="block px-4 py-2 hover:bg-gray-700 transition duration-150"
+      >
+        🏠 Home
+      </a>
+      <a
+        href="#"
+        class="block px-4 py-2 hover:bg-gray-700 transition duration-150"
+      >
+        📊 Dashboard
+      </a>
+      <a
+        href="#"
+        class="block px-4 py-2 hover:bg-gray-700 transition duration-150"
+      >
+        ⚙️ Settings
+      </a>
+      <a
+        href="#"
+        class="block px-4 py-2 hover:bg-gray-700 transition duration-150"
+      >
+        ❓ Help
+      </a>
+    </nav>
+    <div class="p-4 border-t border-gray-700 text-sm">
+      © 2025 MyApp
+    </div>
+  </div>
   <div class="flex h-screen bg-gray-100">
     <!-- Sidebar -->
     <aside class="w-64 bg-white shadow-md hidden md:block">
